@@ -1,0 +1,48 @@
+ #container {
+     border: 2px solid green;
+     height: 100vh;
+     display: flex;
+     /* justify-content; */
+ }
+
+
+ #formDiv {
+     border: 2px solid red;
+     height: 300px;
+     width: 30%;
+     padding: 10px;
+ }
+
+ #movieCardDiv {
+     border: 2px solid black;
+     height: 700px;
+     width: 60%;
+ }
+
+ #formDiv div{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+ }
+
+ input{
+    margin-bottom: 5px;  
+ }
+
+ button{
+    padding: 10px;
+ }
+
+ .card{
+    border: 2px solid blue;
+    height: 250px;
+    width: 30%;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+ }
+ img{
+    height: 150px;
+    width: 90%;
+ }
